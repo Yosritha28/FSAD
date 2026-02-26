@@ -1,0 +1,169 @@
+/* Whole page light gradient */
+.nd-split-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: linear-gradient(135deg, #fdfcfb 0%, #e2d1f9 100%);
+}
+
+/* Outer container with big rounded corners */
+.nd-split-container {
+  display: flex;
+  max-width: 1080px;
+  width: 100%;
+  margin: 32px 16px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.2);
+  background: #ffffff;
+}
+
+/* Left side */
+.nd-left-side {
+  flex: 1;
+  background: radial-gradient(circle at top left, #e0f2fe 0%, #f9f9ff 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+}
+
+.nd-left-card {
+  max-width: 360px;
+}
+
+.nd-left-title {
+  margin: 0 0 6px;
+  font-size: 2.1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+}
+
+.nd-left-subtitle {
+  margin: 0 0 12px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.nd-left-content p {
+  margin-top: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* Right side */
+.nd-right-side {
+  flex: 1.1;
+  background: linear-gradient(145deg, #ecfdf5 0%, #e0f2fe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+}
+
+.nd-right-card {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px 22px 24px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.18);
+}
+
+.nd-right-title {
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+  color: #111827;
+}
+
+.nd-right-subtitle {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Inputs inside card */
+.nd-input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+.nd-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.35);
+}
+
+/* Shared bits */
+.role-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.note {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Reuse your existing button styles (btn-primary, btn-secondary) */
+/* Base button reset */
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+/* Primary: blue */
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+/* Secondary: green */
+.btn-secondary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+  border: none;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+/* Outline: for navbar logout etc. */
+.btn-outline {
+  background: transparent;
+  color: #111827;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.btn-outline:hover {
+  background: rgba(148, 163, 184, 0.12);
+}
